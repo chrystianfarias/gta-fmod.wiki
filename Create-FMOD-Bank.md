@@ -6,7 +6,7 @@ SDK provides the Tatuus FA01 project.
 In the Event list there's a parent folder named **cars** that is
 mandatory in order to make the sound bank working once built. 
 It is necessary that the car's events folder is equal to the bank
-file name located in `modloader/GTAFmod/banks` path. Ex.: `modloader/GTAFmods/banks/ks_nissan_gtr.bank`
+file name. Ex.: `ks_nissan_gtr.bank`
 
 For a better understanding, we suggest to start from the exterior
 engine samples. The operation is very easy: each sample is
