@@ -1,6 +1,0 @@
-Welcome to the GTA FMOD Develop wiki!
-
-* [Create FMOD Bank](https://github.com/chrystianfarias/gta-fmod/wiki/Create-FMOD-Bank);
-* [Bank INI File](https://github.com/chrystianfarias/gta-fmod/wiki/Bank-INI-File);
-* [Config INI File](https://github.com/chrystianfarias/gta-fmod/wiki/Config-INI);
-* [GTAFmod ASI API](https://github.com/chrystianfarias/gta-fmod/wiki/Asi-API);
