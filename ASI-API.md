@@ -9,9 +9,17 @@ int GetCurrentGear();
 ```
 Get current vehicle Gear
 ```cpp
+void SetCurrentGear(int gear);
+```
+Set current vehicle Gear
+```cpp
 float GetClutchValue();
 ```
 Get current clutch value (0.0 - 1.0)
+```cpp
+void SetClutchValue(float clutch);
+```
+Set current clutch value (0.0 - 1.0)
 ```cpp
 void SetVehicleFMODBank(CVehicle* vehicle, string bank);
 ```
